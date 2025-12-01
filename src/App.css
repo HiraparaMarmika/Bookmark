@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f7;
+}
+
+/* Navbar */
+.navbar {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 15px 20px;
+  font-size: 22px;
+}
+
+/* Header */
+.header {
+  padding: 30px;
+  text-align: center;
+  background: white;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Form */
+.BookmarkForm-box {
+  background: white;
+  padding: 30px;
+  margin: 20px auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 30%;
+}
+
+.BookmarkForm-box h3 {
+  text-align: center;
+  font-size: 28px;
+  text-shadow: 2px 2px 2px #7e7cd1;
+}
+
+.BookmarkForm-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.BookmarkForm-box .submit-btn {
+  width: 30%;
+  margin: auto;
+  padding: 10px;
+  background: #1e1e2f;
+  color: white;
+  text-align: center;
+}
+
+.BookmarkForm-box .submit-btn:hover {
+  background: #3e3e5f;
+  cursor: pointer;
+}
+
+.BookmarkForm-box .submit-btn button {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #1e1e2f;
+  color: white;
+  font-size: 15px;
+  text-align: center;
+}
+
+.BookmarkForm-box .submit-btn button:hover {
+  background: #3e3e5f;
+  cursor: pointer;
+}
+
+/* Bookmark List */
+.bookformlist-box h3 {
+  font-size: 30px;
+  padding: 10px;
+  text-shadow: 2px 2px 2px #7e7cd1;
+  color: white;
+}
+
+.bookmark-content {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+
+}
+
+.bookmark-content .bookmark-list {
+  width: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #cfceff;
+  padding: 15px;
+}
+.bookmark-list .dlt-icon{
+  color: #242370;
+  font-size: 25px;
+}
+.bookmark-list a{
+  font-size: 25px;
+}
+.bookmarklist-header {
+  display: flex;
+  background-color: #2b2b41;
+  align-items: center;
+}
+.bookmarklist-header .bookmark-icon{
+  color: whitesmoke;
+  font-size: 25px;
+}
+.no-bookmarks{
+  text-align: center;
+  font-size: 28px;
+  color: rgb(75, 73, 73);
+}
